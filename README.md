@@ -1,3 +1,13 @@
+<!--
+SPDX-License-Identifier: LicenseRef-FABRICA-Proprietary
+Proprietary — not open source; no rights granted without a written licence
+© Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+© Code 2026 Miroslav Šotek. All rights reserved.
+ORCID: 0009-0009-3560-0851
+Contact: www.anulum.li | protoscience@anulum.li
+FABRICA — repository overview
+-->
+
 # FABRICA
 
 FABRICA keeps the versioned parts of the ANULUM ecosystem under one control. It
@@ -26,4 +36,10 @@ agreed with the owner before anything is built.
 
 ## Licence
 
-Not decided yet.
+FABRICA is proprietary software of ANULUM Institute, not open source. Its
+source is public for inspection; any other use needs a written licence from
+the rights holder. See [`LICENSE`](LICENSE),
+[`LICENSES/LicenseRef-FABRICA-Proprietary.txt`](LICENSES/LicenseRef-FABRICA-Proprietary.txt)
+and [`NOTICE`](NOTICE). The works are reserved against text and data mining
+and machine-learning use ([`NOTICE.md`](NOTICE.md)). Licences:
+protoscience@anulum.li.

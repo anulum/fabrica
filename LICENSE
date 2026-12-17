@@ -1,0 +1,15 @@
+FABRICA — proprietary software of ANULUM Institute.
+
+Not open source. The source is published for inspection. Beyond the rights
+GitHub's Terms of Service give users of a public repository (viewing it and
+forking it on GitHub), no right to use, copy, modify, merge, publish,
+distribute, sublicense or sell it is granted to anyone, except under a written
+licence from the rights holder (LicenseRef-FABRICA-Proprietary; see
+LICENSES/). Contact: protoscience@anulum.li.
+
+Text and data mining and machine-learning use (collecting, training,
+fine-tuning or evaluating models) is not licensed; see the permanent Use
+Limitation in LICENSES/LicenseRef-FABRICA-Proprietary.txt.
+
+This licence is the recorded decision of the sole rights holder.
+Decision record: sha256:abc795f33e71b62ecb8db9240e2754ad4cb4373f019a0178030de27526f9cf15
